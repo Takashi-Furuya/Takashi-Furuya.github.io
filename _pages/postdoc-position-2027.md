@@ -6,6 +6,11 @@ author_profile: true
 
 ## Position Overview
 
+ <p style="color: red; font-weight: bold;">
+Applications are now closed. Thank you for your interest.
+</p>
+
+
 Doshisha University invites applications for one postdoctoral researcher to participate in a joint research project with Professor Yury Korolev at the University of Bath, UK. The position is funded through the Royal Society project “ISPF International Collaboration Awards 2025 Round 2 – Japan: **Operator Learning for Gradient Flows with Applications in Imaging**.”
 
 The project focuses primarily on the mathematical foundations of operator learning. Potential research topics include:
