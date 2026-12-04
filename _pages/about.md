@@ -22,17 +22,6 @@ E-mail: [tfuruya@mail.doshisha.ac.jp](mailto:tfuruya@mail.doshisha.ac.jp)
 Personal: [takashi.furuya0101@gmail.com](mailto:takashi.furuya0101@gmail.com)
 
 
-## Open Position
-
-I am recruiting a postdoctoral researcher at Doshisha University for a joint project with Professor Yury Korolev at the University of Bath.
-
-**Application deadline: November 30, 2026, at 11:59 p.m. Japan Standard Time (JST).**
-
-- [View the full announcement in English](/postdoc-position-2027/)
-- [View the Japanese announcement on JREC-IN Portal](https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126090569)
-
-
-
 ## Education and Professional Experience
 
 - **September 2025–present:** Visiting Scientist, RIKEN Center for Advanced Intelligence Project, Computational Physics Machine Learning Team, Japan
